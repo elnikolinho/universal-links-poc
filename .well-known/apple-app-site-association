@@ -1,0 +1,18 @@
+{
+    "applinks": {
+        "apps": [],
+        "details": [
+            {
+                "appID": "9TRG8748X4.app.hesta.com.au.Develop",
+                "paths": [
+                    "*"
+                ]
+            }
+        ]
+    },
+    "webcredentials": {
+        "apps": [
+            "9TRG8748X4.app.hesta.com.au.Develop"
+        ]
+    }
+}

@@ -1,0 +1,12 @@
+[
+    {
+        "relation": ["delegate_permission/common.handle_all_urls"],
+        "target": {
+            "namespace": "android_app",
+            "package_name": "app.hesta.com.au.dev",
+            "sha256_cert_fingerprints": [
+                "FA:17:63:28:9F:1E:C5:E4:06:24:8D:D6:BF:EC:44:4E:91:78:5B:B1:FA:8C:6B:3F:D1:6F:0C:E1:4F:50:6E:6E"
+            ]
+        }
+    }
+]
