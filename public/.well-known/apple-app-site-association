@@ -4,8 +4,10 @@
         "details": [
             {
                 "appID": "8SZMVW5964.app.hesta.com.au.Develop",
-                "paths": [
-                    "*"
+                "components": [
+                    {
+                        "/": "*"
+                    }
                 ]
             }
         ]
