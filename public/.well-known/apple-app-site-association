@@ -3,12 +3,7 @@
         "apps": [],
         "details": [
             {
-                "appID": [
-                    "8SZMVW5964.app.hesta.com.au.Develop",
-                    "FAKETEAMID.app.hesta.com.au.Develop",
-                    "8SZMVW5964.app.hesta.com.au",
-                    "FAKETEAMID.app.hesta.com.au"
-                ],
+                "appID": "8SZMVW5964.app.hesta.com.au.Develop",
                 "components": [
                     {
                         "/": "*"
@@ -17,24 +12,6 @@
             },
             {
                 "appID": "8SZMVW5964.app.hesta.com.au.Develop",
-                "paths": [
-                    "*"
-                ]
-            },
-            {
-                "appID": "FAKETEAMID.app.hesta.com.au.Develop",
-                "paths": [
-                    "*"
-                ]
-            },
-            {
-                "appID": "8SZMVW5964.app.hesta.com.au",
-                "paths": [
-                    "*"
-                ]
-            },
-            {
-                "appID": "FAKETEAMID.app.hesta.com.au",
                 "paths": [
                     "*"
                 ]
