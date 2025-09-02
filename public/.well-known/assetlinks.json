@@ -5,8 +5,26 @@
             "namespace": "android_app",
             "package_name": "app.hesta.com.au.dev",
             "sha256_cert_fingerprints": [
-                "FA:17:63:28:9F:1E:C5:E4:06:24:8D:D6:BF:EC:44:4E:91:78:5B:B1:FA:8C:6B:3F:D1:6F:0C:E1:4F:50:6E:6E",
-                "FA:C6:17:45:DC:09:03:78:6F:B9:ED:E6:2A:96:2B:39:9F:73:48:F0:BB:6F:89:9B:83:32:66:75:91:03:3B:9C",
+                "FA:17:63:28:9F:1E:C5:E4:06:24:8D:D6:BF:EC:44:4E:91:78:5B:B1:FA:8C:6B:3F:D1:6F:0C:E1:4F:50:6E:6E"
+            ]
+        }
+    },
+    {
+        "relation": ["delegate_permission/common.handle_all_urls"],
+        "target": {
+            "namespace": "android_app",
+            "package_name": "app.hesta.com.au.dev",
+            "sha256_cert_fingerprints": [
+                "FA:C6:17:45:DC:09:03:78:6F:B9:ED:E6:2A:96:2B:39:9F:73:48:F0:BB:6F:89:9B:83:32:66:75:91:03:3B:9C"
+            ]
+        }
+    },
+    {
+        "relation": ["delegate_permission/common.handle_all_urls"],
+        "target": {
+            "namespace": "android_app",
+            "package_name": "app.hesta.com.au.dev",
+            "sha256_cert_fingerprints": [
                 "93:87:99:42:85:48:D5:16:F4:FF:F1:8B:F1:6B:7B:C8:84:31:51:08:60:00:E5:41:86:6E:14:BF:57:39:D3:B0"
             ]
         }
